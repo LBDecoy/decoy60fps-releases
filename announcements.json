@@ -1,6 +1,19 @@
 {
   "announcements": [
     {
+      "id": "2026-12-23-what-s-new-in-v2-5-5",
+      "date": "2026-12-23",
+      "tier": "normal",
+      "title": {
+        "en": "What's new in v2.5.5",
+        "ar": "شو الجديد في v2.5.5"
+      },
+      "body": {
+        "en": "• The \"Max Quality\" lane now runs on a new method, on all its cards and with the \"120 FPS\" button 🎞️\n\n• Big clips now take less of the browser's memory while uploading\n\n• Fixed the update that installs again every time you open the app, when there are two copies of it on the PC\n\n• The Checker: improved, and some of its problems fixed\n\n• Tab names in the sidebar no longer show on top of each other when the window is small\n\n• Other improvements and fixes",
+        "ar": "• مسار \"أعلى جودة\" صار على طريقة جديدة، بكل بطاقاته ومع زر \"120 فريم\" 🎞️\n\n• المقاطع الكبيرة صارت تاخذ ذاكرة أقل من المتصفح وقت الرفع\n\n• تم إصلاح مشكلة التحديث اللي بيرجع يتثبّت كل ما تفتح البرنامج، لما يكون في نسختين منه على الجهاز\n\n• الفاحص: تم تحسينه وإصلاح بعض مشاكله\n\n• أسماء التبويبات بالقائمة الجانبية ما عادت تطلع فوق بعض لما تكون النافذة صغيرة\n\n• تحسينات وإصلاحات ثانية"
+      }
+    },
+    {
       "id": "2026-11-17-what-s-new-in-v2-5-4",
       "date": "2026-11-17",
       "tier": "normal",
