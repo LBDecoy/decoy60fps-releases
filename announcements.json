@@ -1,6 +1,33 @@
 {
   "announcements": [
     {
+      "id": "2026-12-24-what-s-new-in-v2-5-6",
+      "date": "2026-12-24",
+      "tier": "normal",
+      "title": {
+        "en": "What's new in v2.5.6",
+        "ar": "شو الجديد في v2.5.6"
+      },
+      "body": {
+        "en": "• The \"Max Quality\" lane is back on the method it had in v2.5.4, on all its cards and with the \"120 FPS\" button 🎞️\n\n• The update window no longer freezes. You will notice it from the update after this one\n\n• \"Help & FAQ\": two answers updated, about the clip's length and about the final quality\n\n• Other improvements and fixes",
+        "ar": "• مسار \"أعلى جودة\" رجع على الطريقة اللي كانت بـ v2.5.4، بكل بطاقاته ومع زر \"120 فريم\" 🎞️\n\n• نافذة التحديث ما عادت تعلّق، وراح تلاحظ الفرق من التحديث اللي بعد هذا\n\n• \"المساعدة\": تم تحديث جوابين، عن طول المقطع وعن الجودة النهائية\n\n• تحسينات وإصلاحات ثانية"
+      }
+    },
+    {
+      "id": "2026-12-24-v2-5-6-is-out",
+      "date": "2026-12-24",
+      "tier": "urgent",
+      "title": {
+        "en": "v2.5.6 is out",
+        "ar": "نزل تحديث v2.5.6"
+      },
+      "body": {
+        "en": "• The \"Max Quality\" lane is back on the method it had in v2.5.4, on all its cards and with the \"120 FPS\" button 🎞️\n\nClick the bell at the top to see all the details",
+        "ar": "• مسار \"أعلى جودة\" رجع على الطريقة اللي كانت بـ v2.5.4، بكل بطاقاته ومع زر \"120 فريم\" 🎞️\n\nاضغط على الجرس فوق عشان تشوف كل التفاصيل"
+      },
+      "expires": "2026-12-31"
+    },
+    {
       "id": "2026-12-23-what-s-new-in-v2-5-5",
       "date": "2026-12-23",
       "tier": "normal",
