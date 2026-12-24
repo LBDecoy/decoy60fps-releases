@@ -14,20 +14,6 @@
       }
     },
     {
-      "id": "2026-12-23-v2-5-5-is-out",
-      "date": "2026-12-23",
-      "tier": "urgent",
-      "title": {
-        "en": "v2.5.5 is out",
-        "ar": "نزل تحديث v2.5.5"
-      },
-      "body": {
-        "en": "• The \"Max Quality\" lane now runs on a new method, on all its cards and with the \"120 FPS\" button 🎞️\n\nClick the bell at the top to see all the details",
-        "ar": "• مسار \"أعلى جودة\" صار على طريقة جديدة، بكل بطاقاته ومع زر \"120 فريم\" 🎞️\n\nاضغط على الجرس فوق عشان تشوف كل التفاصيل"
-      },
-      "expires": "2026-12-30"
-    },
-    {
       "id": "2026-11-17-what-s-new-in-v2-5-4",
       "date": "2026-11-17",
       "tier": "normal",
