@@ -12,6 +12,7 @@
   "lane_locks": [
     {
       "id": "max",
+      "up_to": "2.5.6",
       "banner": {
         "en": "Please use the Safe lane until a new method is ready.",
         "ar": "يرجى استخدام المسار الآمن إلى أن تتوفر طريقة جديدة."
