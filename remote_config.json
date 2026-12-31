@@ -8,5 +8,14 @@
     },
     "url": "https://decoy60fps.com/decoy-reels"
   },
-  "upload_body": "buffer"
+  "upload_body": "buffer",
+  "lane_locks": [
+    {
+      "id": "max",
+      "banner": {
+        "en": "Please use the Safe lane until a new method is ready.",
+        "ar": "يرجى استخدام المسار الآمن إلى أن تتوفر طريقة جديدة."
+      }
+    }
+  ]
 }
