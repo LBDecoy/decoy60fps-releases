@@ -14,6 +14,20 @@
       }
     },
     {
+      "id": "2027-01-02-v2-5-8-is-out",
+      "date": "2027-01-02",
+      "tier": "urgent",
+      "title": {
+        "en": "v2.5.8 is out",
+        "ar": "نزل تحديث v2.5.8"
+      },
+      "body": {
+        "en": "• The \"Max Quality\" lane: the way the clip is prepared has been updated, with changes to the method itself, and long clips are now ready faster 🎞️\n\n• No more license key request if the Windows activation key changes",
+        "ar": "• مسار \"أعلى جودة\": تم تحديث طريقة تجهيز المقطع وتغييرات على الطريقة نفسها، وصارت المقاطع الطويلة تجهز أسرع 🎞️\n\n• إذا تغيّر مفتاح تفعيل Windows ما راح يرجع يطلب منك مفتاح الترخيص"
+      },
+      "expires": "2027-01-09"
+    },
+    {
       "id": "2026-12-31-what-s-new-in-v2-5-7",
       "date": "2026-12-31",
       "tier": "normal",
