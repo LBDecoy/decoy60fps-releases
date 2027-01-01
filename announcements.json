@@ -1,6 +1,19 @@
 {
   "announcements": [
     {
+      "id": "2027-01-02-what-s-new-in-v2-5-8",
+      "date": "2027-01-02",
+      "tier": "normal",
+      "title": {
+        "en": "What's new in v2.5.8",
+        "ar": "شو الجديد في v2.5.8"
+      },
+      "body": {
+        "en": "• The \"Max Quality\" lane: the way the clip is prepared has been updated, with changes to the method itself, and long clips are now ready faster 🎞️\n\n• The app now accepts MP4 clips it used to refuse, and the low sound on clips recorded in mono is fixed\n\n• License: after this update, the app no longer asks for your license key again if the Windows activation key changes\n\n• The \"120 FPS\" button turns off by itself if the clip isn't 120 fps, and comes back on with a 120 clip\n\n• \"Downloads\": the cards are no longer cut off when the window is small\n\n• Other improvements and fixes",
+        "ar": "• مسار \"أعلى جودة\": تم تحديث طريقة تجهيز المقطع وتغييرات على الطريقة نفسها، وصارت المقاطع الطويلة تجهز أسرع 🎞️\n\n• صار البرنامج يقبل مقاطع MP4 كانت ترفض قبل، وتم إصلاح الصوت المنخفض بالمقاطع المسجلة بصوت مونو\n\n• الترخيص: بعد هذا التحديث، إذا تغيّر مفتاح تفعيل Windows ما راح يرجع البرنامج يطلب منك مفتاح الترخيص\n\n• زر \"120 فريم\" بيطفي لحاله إذا كان المقطع مش 120 فريم، وبيرجع يشتغل مع مقطع 120\n\n• \"التحميلات\": البطاقات ما عادت تنقص لما تكون النافذة صغيرة\n\n• تحسينات وإصلاحات ثانية"
+      }
+    },
+    {
       "id": "2026-12-31-what-s-new-in-v2-5-7",
       "date": "2026-12-31",
       "tier": "normal",
@@ -12,20 +25,6 @@
         "en": "• The \"Max Quality\" lane works again with a new method, on all its cards and with the \"120 FPS\" button 🎞️\n\n• The lane is paused in older versions. Update to v2.5.7 to use it\n\n• Other improvements and fixes",
         "ar": "• مسار \"أعلى جودة\" رجع يشتغل بطريقة جديدة، بكل بطاقاته ومع زر \"120 فريم\" 🎞️\n\n• المسار متوقف بالإصدارات القديمة، حدّث إلى v2.5.7 عشان تستخدمه\n\n• تحسينات وإصلاحات ثانية"
       }
-    },
-    {
-      "id": "2026-12-31-v2-5-7-is-out",
-      "date": "2026-12-31",
-      "tier": "urgent",
-      "title": {
-        "en": "v2.5.7 is out",
-        "ar": "نزل تحديث v2.5.7"
-      },
-      "body": {
-        "en": "• The \"Max Quality\" lane works again with a new method, on all its cards 🎞️\n\n• The lane is paused in older versions. Update to v2.5.7 to use it",
-        "ar": "• مسار \"أعلى جودة\" رجع يشتغل بطريقة جديدة، بكل بطاقاته 🎞️\n\n• المسار متوقف بالإصدارات القديمة، حدّث إلى v2.5.7 عشان تستخدمه"
-      },
-      "expires": "2027-01-07"
     },
     {
       "id": "2026-12-24-what-s-new-in-v2-5-6",
